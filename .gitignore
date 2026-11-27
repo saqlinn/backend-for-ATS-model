@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+.env.*
+
+# Personal and sensitive files
+*.db
+*.sqlite
+*.sqlite3
+
+# Personal resume documents
+personal_resume.pdf
+my_resume.pdf
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
